@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "description": "Manual annotations for ten locally generated, style-inspired synthetic manuscripts. Page indexes are zero-based; null denotes unpaginated DOCX.",
+  "cases": [
+    {
+      "id": "ieee_double", "split": "development", "format": "pdf",
+      "citations": [
+        {"raw": "[1, 3-4]", "page": 0, "column": "left", "reference_keys": ["10.1000/ieee.1", "10.1000/ieee.3", "10.1000/ieee.4"], "source": "Method A follows [1, 3-4]."},
+        {"raw": "[1]", "page": 0, "column": "left", "reference_keys": ["10.1000/ieee.1"], "source": "A repeat experiment confirms [1]."}
+      ],
+      "references": ["10.1000/ieee.1", "10.1000/ieee.3", "10.1000/ieee.4"],
+      "figures": [{"id": "1", "caption": "Fig. 1: System architecture", "page": 0}, {"id": "2", "caption": "FIGURE 2. Validation panels", "page": 0}],
+      "tables": [{"id": "I", "caption": "TABLE I. Baseline scores", "page": 0}, {"id": "II", "caption": "TABLE II. Ablation scores", "page": 0}],
+      "sections": [{"title": "1 INTRODUCTION", "page": 0}, {"title": "REFERENCES", "page": 0}],
+      "reading_order": ["Method A follows", "A repeat experiment", "Fig. 1:", "Further details appear", "REFERENCES"]
+    },
+    {
+      "id": "journal_single", "split": "development", "format": "pdf",
+      "citations": [
+        {"raw": "(Smith, 2020)", "page": 0, "column": "left", "reference_keys": ["10.1000/journal.1"], "source": "We follow (Smith, 2020) and (Doe & Ray, 2021)."},
+        {"raw": "(Doe & Ray, 2021)", "page": 0, "column": "left", "reference_keys": ["10.1000/journal.2"], "source": "We follow (Smith, 2020) and (Doe & Ray, 2021)."}
+      ],
+      "references": ["10.1000/journal.1", "10.1000/journal.2"],
+      "figures": [{"id": "1", "caption": "Figure 1. Sample pipeline", "page": 0}],
+      "tables": [{"id": "1", "caption": "Table 1. Accuracy by group", "page": 0}],
+      "sections": [{"title": "Introduction", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "elsevier_style", "split": "development", "format": "pdf",
+      "citations": [{"raw": "[2]", "page": 0, "column": "left", "reference_keys": ["10.1000/elsevier.2"], "source": "Comparison uses [2]."}],
+      "references": ["10.1000/elsevier.2"],
+      "figures": [{"id": "1", "caption": "Fig. 1(a): Input panel / Fig. 1(b): Output panel", "page": 0}],
+      "tables": [{"id": "1", "caption": "Table 1: Comparison results", "page": 0}],
+      "sections": [{"title": "1. Introduction", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "springer_supplement", "split": "development", "format": "pdf",
+      "citations": [{"raw": "(Chen et al., 2019)", "page": 0, "column": "left", "reference_keys": ["10.1000/springer.1"], "source": "Supplementary data follow (Chen et al., 2019)."}],
+      "references": ["10.1000/springer.1"],
+      "figures": [{"id": "S1", "caption": "Supplementary Figure S1. Validation image", "page": 0}],
+      "tables": [{"id": "S1", "caption": "Supplementary Table S1. Validation values", "page": 0}],
+      "sections": [{"title": "Background", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "ieee_roman_table", "split": "development", "format": "pdf",
+      "citations": [{"raw": "[2]", "page": 0, "column": "left", "reference_keys": ["10.1000/ieee.2"], "source": "As described in [2], measurements follow."}],
+      "references": ["10.1000/ieee.2"],
+      "figures": [{"id": "3", "caption": "Fig. 3. Measurement diagram", "page": 0}],
+      "tables": [{"id": "IV", "caption": "TABLE IV / MODEL COMPARISON", "page": 0}],
+      "sections": [{"title": "II. METHODS", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "borderless_table", "split": "development", "format": "pdf",
+      "citations": [], "references": [], "figures": [],
+      "tables": [{"id": "unlabeled:p1:matrix1", "caption": null, "page": 0, "source": "Model Accuracy Latency / A 0.91 12 / B 0.94 15"}],
+      "sections": [{"title": "Results", "page": 0}]
+    },
+    {
+      "id": "bracket_context", "split": "development", "format": "pdf",
+      "citations": [{"raw": "[1]", "page": 0, "column": "left", "reference_keys": ["10.1000/bracket.1"], "source": "The method follows [1]."}],
+      "references": ["10.1000/bracket.1"], "figures": [], "tables": [],
+      "sections": [{"title": "Methods", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "multiline_captions", "split": "held_out", "format": "pdf",
+      "citations": [{"raw": "[2]", "page": 0, "column": "left", "reference_keys": ["10.1000/multi.2"], "source": "The experiment extends [2]."}],
+      "references": ["10.1000/multi.2"],
+      "figures": [{"id": "4", "caption": "Figure 4: Multi-panel evaluation across two independent cohorts", "page": 0}],
+      "tables": [{"id": "III", "caption": "TABLE III / COMPARISON ACROSS DATASETS", "page": 0}],
+      "sections": [{"title": "Results", "page": 0}, {"title": "References", "page": 0}]
+    },
+    {
+      "id": "docx_ieee", "split": "held_out", "format": "docx",
+      "citations": [
+        {"raw": "[1, 3–4]", "page": null, "reference_keys": ["10.1000/docx.1", "10.1000/docx.3", "10.1000/docx.4"], "source": "Prior work [1, 3–4] informs this experiment."},
+        {"raw": "[1]", "page": null, "reference_keys": ["10.1000/docx.1"], "source": "Repeated evidence [1] is noted."}
+      ],
+      "references": ["10.1000/docx.1", "10.1000/docx.3", "10.1000/docx.4"],
+      "figures": [{"id": "1", "caption": "Figure 1(a): Experimental setup / Figure 1(b): Control setup", "page": null}],
+      "tables": [{"id": "II", "caption": "TABLE II. Summary scores", "page": null}],
+      "sections": [{"title": "1 Introduction", "page": null}, {"title": "References", "page": null}]
+    },
+    {
+      "id": "docx_journal", "split": "held_out", "format": "docx",
+      "citations": [
+        {"raw": "(Smith, 2020)", "page": null, "reference_keys": ["10.1000/docx.j1"], "source": "The model follows (Smith, 2020) and (Ray, 2021)."},
+        {"raw": "(Ray, 2021)", "page": null, "reference_keys": ["10.1000/docx.j2"], "source": "The model follows (Smith, 2020) and (Ray, 2021)."}
+      ],
+      "references": ["10.1000/docx.j1", "10.1000/docx.j2"],
+      "figures": [{"id": "2", "caption": "Fig. 2: Workflow overview", "page": null}],
+      "tables": [{"id": "1", "caption": "Table 1: Borderless evaluation", "page": null}],
+      "sections": [{"title": "Background", "page": null}, {"title": "References", "page": null}]
+    }
+  ]
+}

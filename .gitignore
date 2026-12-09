@@ -151,6 +151,16 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
+!apps/web/.env.local.example
+.local-data/
+node_modules/
+.next/
+*.tsbuildinfo
+apps/web/out/
+apps/web/playwright-report/
+apps/web/test-results/
 .envrc
 .venv
 env/
